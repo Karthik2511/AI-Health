@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "AI Health Detection",
+    "slug": "ai-health-detection",
+    "version": "1.0.0",
+    "scheme": "aihealth",
+    "platforms": [
+        "android",
+        "ios",
+        "web"
+    ],
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.aihealth.detection",
+      "versionCode": 1,
+      "permissions": ["RECORD_AUDIO"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.aihealth.detection",
+      "buildNumber": "1",
+      "icon": "./assets/favicon.png"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "extra": {
+      "EXPO_PUBLIC_GEMINI_API_KEY": "AIzaSyAnlZv3r709UkdJSbQ8qddDfPvAaW-IvkM",
+      "EXPO_PUBLIC_GOOGLE_OAUTH_CLIENT_ID": "1013773532773-j4ukh49hblpd9macf76o973l7hmif8j9.apps.googleusercontent.com",
+      "eas": {
+        "projectId": "376ecad9-da16-4b00-8472-dea059161700"
+      }
+    }
+  }
+}
